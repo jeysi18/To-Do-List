@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #8ea7c9;
+}
+
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    width: 400px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px 20px;
+
+    border-radius: 50px;
+    border: 1px solid #ccc;
+    outline: none;
+
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 20px;
+
+    border-radius: 50px;
+    border: 1px solid #999;
+    background: white;
+
+    cursor: pointer;
+    font-size: 16px;
+
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #6c8fc7;
+    color: white;
+}
+
+ul {
+    list-style: disc;
+    padding-left: 25px;
+    text-align: left;
+}
+
+li::marker {
+    color: #6c8fc7;
+}
+
+li {
+    margin-bottom: 10px;
+    padding: 10px 40px 10px 10px;
+
+    border-radius: 12px;
+    background: #f5f7fb;
+
+    position: relative;
+}
+
+li button {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 12px;
+
+    background: #ffadad;
+    border: none;
+}
+
+li button:hover {
+    background: #ff6b6b;
+    color: white;
+}
+
+ul {
+    list-style: disc;
+    padding-left: 25px;
+}
+
+li {
+    position: relative;
+    margin-bottom: 12px;
+    padding: 10px 40px 10px 15px;
+    border-radius: 15px;
+
+    background: rgba(255,255,255,0.75);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+li::marker {
+    color: #bdb2ff;
+    font-size: 18px;
+}
+
+li button {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    background: #ffadad;
+    border-radius: 10px;
+    padding: 5px 10px;
+    font-size: 12px;
+}
